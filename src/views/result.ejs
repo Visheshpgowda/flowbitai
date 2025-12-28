@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Invoice Result</title>
+</head>
+<body>
+
+<h2>✅ Normalized Invoice</h2>
+<pre><%= JSON.stringify(result.normalizedInvoice, null, 2) %></pre>
+
+<h2>🧠 Decision</h2>
+<p><strong><%= result.decision.decision %></strong></p>
+
+<% if (result.decision.reasons.length > 0) { %>
+  <ul>
+    <% result.decision.reasons.forEach(r => { %>
+      <li><%= r %></li>
+    <% }) %>
+  </ul>
+<% } %>
+
+<h2>📜 Audit Trail</h2>
+<pre><%= JSON.stringify(result.auditTrail, null, 2) %></pre>
+
+<a href="/">⬅ Back</a>
+
+</body>
+</html>

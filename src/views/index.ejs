@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Invoice Processor</title>
+</head>
+<body>
+  <h2>📄 Submit Invoice</h2>
+
+  <form method="POST" action="/process">
+    <label>Vendor</label><br/>
+    <input name="vendor" required /><br/><br/>
+
+    <label>Invoice Number</label><br/>
+    <input name="invoiceNumber" required /><br/><br/>
+
+    <label>Raw Invoice Text</label><br/>
+    <textarea name="rawText" rows="4" cols="40"></textarea><br/><br/>
+
+    <button type="submit">Process Invoice</button>
+  </form>
+</body>
+</html>
